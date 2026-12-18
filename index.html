@@ -409,11 +409,18 @@
     }
 
     .contact-item a {
+      display: inline-block;
       color: var(--text);
+      cursor: pointer;
       font-weight: 650;
+      text-decoration-line: underline;
       text-decoration-color: var(--accent-dark);
       text-underline-offset: 4px;
       overflow-wrap: anywhere;
+    }
+
+    .contact-item a:hover {
+      color: var(--accent);
     }
 
     .contact-form {
